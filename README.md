@@ -1,3 +1,5 @@
 # SQL Data Engineering Projects 
 
-The following prokects are a collection of SQL projects that I ahve worked on to practice and reinforce my skills with data engineering tools. I will be using this repo to showcase my skills.
+About This Repository
+
+This repository is a collection of SQL projects I've built to practice and sharpen my data engineering skills. Each project demonstrates hands-on experience with the tools and techniques used in real-world data pipelines, and together they serve as a portfolio of my progress toward a senior data engineer role.
